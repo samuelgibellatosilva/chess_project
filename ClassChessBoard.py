@@ -34,6 +34,11 @@ def check_if_movement_is_allowed(chess_piece, piece_starting_x_coordinate, piece
         elif chess_piece == "King":
             king_movement_basic_logic()
 
+    # GGS 2026-08-29
+    # all this methods should be at the class itself, ex Knight.movement_basic_logic(), if you need the board position this will be parameters that the 
+    # Knight.movement_basic_logic(...) if necessary, the BOARD DOES NOT KNOW HOW A PIECE MOVE.
+    # The boards know that in this position there is a piece, you call the piece to let you know if can move or not.
+    
     def rook_movement_basic_logic():
         for i in range(78):
             board_position = f"{i:02d}"
@@ -166,7 +171,10 @@ class ChessBoard:
 
 
 
-
+# GGS 2026-08-29
+# Before there were Knight class, then Knight_White and Knigh_Black, this still a valid concept, is not what I would do but still ok
+# the difference between the classes are the image, and maybe which direction they can progress like or Pawn. Up to you have have something at the constructor of Pawn
+# or have Pawn and Black and White Pawn inherting from Pawn, the movement in my opnion should stay in the Pawn class.
 
 
 # So within [][], its [y][x] essentially and it begins with [0][0]
