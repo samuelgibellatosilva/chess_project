@@ -6,4 +6,4 @@ def run_chess_game():
     A1 = ChessPosition(1, 1, "Black")
 
 if __name__ == "__main__":
-    chess_game()
+    run_chess_game()
