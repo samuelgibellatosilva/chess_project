@@ -1,5 +1,5 @@
 import numpy as np
-
+from ClassChessBoard import *
 
 
 class ChessPiece:
@@ -33,6 +33,7 @@ class ChessPiece:
                 valid_y_coordinates = str(int(self.y_coordinate) + n)
                 self.valid_moves.append(self.x_coordinate + valid_y_coordinates)
                 n += direction
+        self.valid_moves = []
         add_valid_rook_moves_y_coordinate()
         add_valid_rook_moves_x_coordinate()
 

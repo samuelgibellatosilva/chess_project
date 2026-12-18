@@ -1,13 +1,4 @@
-from operator import truediv
 
-
-class ChessPosition:
-    def __init__(self, x_coordinate, y_coordinate):
-        self.x_coordinate: str = x_coordinate
-        self.y_coordinate: str = y_coordinate
-
-    def check_if_chess_piece_occupied(self, chesspiece):
-        return self.x_coordinate == chesspiece.x_coordinate and self.y_coordinate == chesspiece.y_coordinate
 
 
 class ChessPiece:
@@ -39,12 +30,3 @@ class ChessBoard:
 
 
 
-Position_4_0 = ChessPosition("4", "0")
-chess_piece = ChessPiece("White", "0", "0")
-chess_piece_2 = ChessPiece("White", "4", "0")
-
-print(Position_4_0.check_if_chess_piece_occupied(chess_piece_2))
-
-print(chess_piece.method(Position_4_0))
-chess_piece.x_coordinate = "1"
-print(chess_piece.method(Position_4_0))
